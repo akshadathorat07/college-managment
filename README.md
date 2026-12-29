@@ -1,11 +1,11 @@
 # college-managment
 This is college Managment System
 
-##Team Members
+## Team Members
 -student1
 -student2
 
-##Langauage
+## Langauage
 HTML
 CSS
 JS
